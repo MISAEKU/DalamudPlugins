@@ -2,7 +2,7 @@
   {
     "Name": "Smart Npc",
     "InternalName": "SmartNpc",
-    "AssemblyVersion": "0.18.69.76",
+    "AssemblyVersion": "0.18.69.77",
     "Author": "MISAEKU",
     "Punchline": "召唤最多 4 个 NPC，可设置跟随、外观、动作和台词。",
     "Description": "输入 /smartnpc 打开面板。主 NPC 和 3 个副 NPC 可以分别设置名字、性格、站位和 Glamourer 外观设计。NPC 仅在本地显示，不参与战斗、制作或任务。",
@@ -25,8 +25,8 @@
     "LoadPriority": 0,
     "AcceptsFeedback": true,
     "RepoUrl": "https://github.com/MISAEKU/SmartNPC",
-    "DownloadLinkInstall": "https://github.com/MISAEKU/SmartNPC/releases/download/0.18.69.76/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/MISAEKU/SmartNPC/releases/download/0.18.69.76/latest.zip"
+    "DownloadLinkInstall": "https://github.com/MISAEKU/SmartNPC/releases/download/0.18.69.77/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/MISAEKU/SmartNPC/releases/download/0.18.69.77/latest.zip"
   },
   {
     "Name": "Minion Humanizer",
